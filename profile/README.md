@@ -17,10 +17,10 @@
 | <img src="https://github.com/dbsgustmd.png" width="120"> | <img src="https://github.com/dz-1010.png" width="120"> | <img src="https://github.com/rimedang.png" width="120"> | <img src="https://github.com/likevanilla.png" width="120"> | <img src="https://github.com/JJING-WONG.png" width="120"> |
 
 ### ⚙️ 백엔드
-| 백엔드 | 백엔드 | 백엔드 | 백엔드 | 
-|:---:|:---:|:---:|:---:|
-| [정다운](https://github.com/wjdekdns1028) | [박종범](https://github.com/quakwhad) | [서연진](https://github.com/shtfh) | 
-| <img src="https://github.com/wjdekdns1028.png" width="120"> | <img src="https://github.com/quakwhad.png" width="120"> |
+| 백엔드 | 백엔드 | 백엔드 | 
+|:---:|:---:|:---:|
+| [정다운](https://github.com/wjdekdns1028) | [박종범](https://github.com/quakwhad) | [서연진](https://github.com/shtfh) 
+| <img src="https://github.com/wjdekdns1028.png" width="120"> | <img src="https://github.com/quakwhad.png" width="120"> | <img src="https://github.com/shtfh.png" width="120"> 
 ### 🤖 AI
 | AI | AI | AI | AI |
 |:---:|:---:|:---:|:---:|
